@@ -1,0 +1,539 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Life Ignited - Fitness App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'fli-orange': '#FF6B35',
+            'fli-dark': '#1A1A1A',
+            'fli-gray': '#F5F5F5',
+            'fli-accent': '#FF8C42'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .carousel-container { scroll-behavior: smooth; }
+    .flame-icon {
+      background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
+  <style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.top-0{top:0px}.z-50{z-index:50}.mx-3{margin-left:0.75rem;margin-right:0.75rem}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.w-64{width:16rem}.w-full{width:100%}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-dashed{border-style:dashed}.border-fli-orange{--tw-border-opacity:1;border-color:rgb(255 107 53 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-white\/30{border-color:rgb(255 255 255 / 0.3)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-fli-gray{--tw-bg-opacity:1;background-color:rgb(245 245 245 / var(--tw-bg-opacity, 1))}.bg-fli-orange{--tw-bg-opacity:1;background-color:rgb(255 107 53 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-100{--tw-gradient-from:#dbeafe var(--tw-gradient-from-position);--tw-gradient-to:rgb(219 234 254 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-fli-gray{--tw-gradient-from:#F5F5F5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 245 245 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-fli-orange{--tw-gradient-from:#FF6B35 var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 107 53 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-100{--tw-gradient-from:#dcfce7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(220 252 231 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-100{--tw-gradient-from:#ffedd5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 237 213 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-100{--tw-gradient-from:#f3e8ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(243 232 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-50{--tw-gradient-from:#faf5ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(250 245 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-50{--tw-gradient-to:#eff6ff var(--tw-gradient-to-position)}.to-fli-accent{--tw-gradient-to:#FF8C42 var(--tw-gradient-to-position)}.to-green-50{--tw-gradient-to:#f0fdf4 var(--tw-gradient-to-position)}.to-orange-50{--tw-gradient-to:#fff7ed var(--tw-gradient-to-position)}.to-purple-100{--tw-gradient-to:#f3e8ff var(--tw-gradient-to-position)}.to-purple-50{--tw-gradient-to:#faf5ff var(--tw-gradient-to-position)}.to-white{--tw-gradient-to:#fff var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-4{padding-bottom:1rem}.pt-16{padding-top:4rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-tight{line-height:1.25}.text-fli-dark{--tw-text-opacity:1;color:rgb(26 26 26 / var(--tw-text-opacity, 1))}.text-fli-orange{--tw-text-opacity:1;color:rgb(255 107 53 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-90{opacity:0.9}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-fli-accent:hover{--tw-bg-opacity:1;background-color:rgb(255 140 66 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}@media (min-width: 768px){.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}}</style><style type="text/css">:root img[width="728"][height="90"], :root [href="https://adstub.net/cina777/"], :root [href="https://adstub.net/arab777/"], :root [href="https://adstub.net/ratu89/"], :root [href="https://adstub.net/judi89/"], :root [href^="//mage98rquewz.com/"], :root [href^="//x4pollyxxpush.com/"], :root span[id^="ezoic-pub-ad-placeholder-"], :root ins.adsbygoogle[data-ad-slot], :root ins.adsbygoogle[data-ad-client], :root img[src^="https://s-img.adskeeper.com/"], :root guj-ad, :root gpt-ad, :root div[id^="zergnet-widget"], :root div[id^="vuukle-ad-"], :root div[id^="taboola-stream-"], :root div[id^="sticky_ad_"], :root div[id^="st"][style^="z-index: 999999999;"], :root div[id^="gpt_ad_"], :root div[id^="ezoic-pub-ad-"], :root div[id^="dfp-ad-"], :root div[id^="crt-"][style], :root div[id^="adspot-"], :root div[id^="adrotate_widgets-"], :root ps-connatix-module, :root div[id^="ad_position_"], :root div[id^="ad-div-"], :root div[id*="ScriptRoot"], :root div[id*="MarketGid"], :root [href="https://adstub.net/rusia777/"], :root div[data-id-advertdfpconf], :root div[data-dfp-id], :root hl-adsense, :root div[data-contentexchange-widget], :root div[data-alias="300x250 Ad 2"], :root div[data-adzone], :root div[data-adunit-path], :root div[data-adname], :root div[data-ad-targeting], :root div[data-ad-region], :root div[data-ad-placeholder], :root div[aria-label="Ads"], :root display-ads, :root display-ad-component, :root atf-ad-slot, :root aside[id^="adrotate_widgets-"], :root amp-fx-flying-carpet, :root amp-embed[type="taboola"], :root amp-connatix-player, :root amp-ad-custom, :root amp-ad, :root div[id^="google_dfp_"], :root ad-slot, :root ad-shield-ads, :root a[style="width:100%;height:100%;z-index:10000000000000000;position:absolute;top:0;left:0;"], :root a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"] + .ob_source, :root a[href^="https://xbet-4.com/"], :root div[id^="ad-position-"], :root a[href^="https://www.toprevenuegate.com/"], :root a[href^="https://www.purevpn.com/"][href*="&utm_source=aff-"], :root a[href^="https://www.privateinternetaccess.com/"] > img, :root a[href^="https://www.onlineusershielder.com/"], :root a[href^="https://financeads.net/tc.php?"], :root a[href^="https://www.mrskin.com/tour"], :root a[href^="https://www.infowarsstore.com/"] > img, :root a[href^="https://www.highperformancecpmgate.com/"], :root a[href^="https://www.highcpmrevenuenetwork.com/"], :root a[href^="https://www.get-express-vpn.com/offer/"], :root a[href^="https://lnkxt.bannerator.com/"], :root a[href^="https://www.geekbuying.com/dynamic-ads/"], :root a[href^="https://www.financeads.net/tc.php?"], :root a[href^="https://www.effectiveratecpm.com/"], :root [href^="https://www.herbanomic.com/"] > img, :root a[href^="https://maymooth-stopic.com/"], :root a[href^="https://www.dql2clk.com/"], :root a[href^="https://www.nutaku.net/signup/landing/"], :root a[href^="https://www.dating-finder.com/signup/?ai_d="], :root a[href^="https://explore-site.com/"], :root a[href^="https://www.brazzersnetwork.com/landing/"], :root a[href^="https://www.adxsrve.com/"], :root [data-template-type="nativead"], :root a[href^="https://www.endorico.com/Smartlink/"], :root a[href^="https://www.adultempire.com/"][href*="?partner_id="], :root a[href^="https://voluum.prom-xcams.com/"], :root a[href^="https://twinrdsyte.com/"], :root a[href^="https://twinrdsrv.com/"], :root a[href^="https://trk.nfl-online-streams.club/"], :root a[href^="https://tracking.avapartner.com/"], :root a[href^="https://track.wg-aff.com"], :root a[href^="https://track.ultravpn.com/"], :root a[href^="https://track.afcpatrk.com/"], :root a[href^="https://torguard.net/aff.php"] > img, :root [data-identity="adhesive-ad"], :root a[href^="https://tc.tradetracker.net/"] > img, :root a[href^="https://tatrck.com/"], :root a[href^="https://click.candyoffers.com/"], :root [href^="https://zstacklife.com/"] img, :root a[href^="https://t.aslnk.link/"], :root a[href^="https://t.adating.link/"], :root a[href^="https://go.trackitalltheway.com/"], :root [href^="https://track.fiverr.com/visit/"] > img, :root a[href^="https://syndication.exoclick.com/"], :root a[href^="https://syndication.dynsrvtbg.com/"], :root div[data-alias="300x250 Ad 1"], :root a[href^="https://syndicate.contentsserved.com/"], :root a[href^="https://svb-analytics.trackerrr.com/"], :root [href="https://adstub.net/gaza88/"], :root a[href^="https://ad.doubleclick.net/"], :root a[href^="https://static.fleshlight.com/images/banners/"], :root a[href^="https://slkmis.com/"], :root bottomadblock, :root a[href^="https://s.zlinkd.com/"], :root a[href^="https://s.zlink3.com/"], :root a[href^="https://www.mrskin.com/account/"], :root a[href^="https://s.optzsrv.com/"], :root a[href^="https://s.ma3ion.com/"], :root a[href^="https://s.eunow4u.com/"], :root #kt_player > div[style$="display: block;"][style*="inset: 0px;"], :root [href$="/sexdating.php"], :root a[href^="https://quotationfirearmrevision.com/"], :root a[href^="https://pubads.g.doubleclick.net/"], :root a[href^="https://prf.hn/click/"][href*="/camref:"] > img, :root a[href^="https://www.dating-finder.com/?ai_d="], :root a[href^="https://serve.awmdelivery.com/"], :root a[href^="https://prf.hn/click/"][href*="/adref:"] > img, :root app-ad, :root [href^="https://ap.octopuspop.com/click/"] > img, :root a[href^="https://postback1win.com/"], :root a[href^="https://mmwebhandler.aff-online.com/"], :root a[href^="https://www.bet365.com/"][href*="affiliate="], :root a[href^="https://pb-track.com/"], :root a[href^="https://pb-front.com/"], :root a[href^="https://paid.outbrain.com/network/redir?"], :root a[href^="https://streamate.com/landing/click/"], :root div[class^="Adstyled__AdWrapper-"], :root a[href^="https://osfultrbriolenai.info/"], :root a[href^="https://upsups.click/"], :root a[href^="https://ndt5.net/"], :root a[href^="https://natour.naughtyamerica.com/track/"], :root a[href^="https://mediaserver.entainpartners.com/renderBanner.do?"], :root a[href^="https://m.do.co/c/"] > img, :root a[href^="https://lead1.pl/"], :root a[href^="https://landing.brazzersnetwork.com/"], :root a[href^="https://join.virtuallust3d.com/"], :root a[href^="https://kiksajex.com/"], :root a[href^="https://juicyads.in/"], :root a[href^="https://snowdayonline.xyz/"], :root a[href^="https://mediaserver.gvcaffiliates.com/renderBanner.do?"], :root a[href^="https://join.dreamsexworld.com/"], :root a[href^="https://jaxofuna.com/"], :root a[href^="https://italarizege.xyz/"], :root a[href^="https://iqbroker.com/"][href*="?aff="], :root a[href^="https://identicaldrench.com/"], :root a[href^="https://hot-growngames.life/"], :root a[href^="https://helmethomicidal.com/"], :root a[href^="https://golinks.work/"], :root ark-top-ad, :root a[href^="https://s.zlinkn.com/"], :root a[href^="https://go.xxxvjmp.com/"], :root [class^="tile-picker__CitrusBannerContainer-sc-"], :root a[href^="https://go.xxxiijmp.com"], :root a[href^="https://go.xtbaffiliates.com/"], :root [data-role="tile-ads-module"], :root a[href^="https://go.xlviirdr.com"], :root div[class$="-adlabel"], :root a[href^="https://go.xlviiirdr.com"], :root a[href^="https://ismlks.com/"], :root [href^="https://www.mypillow.com/"] > img, :root a[href^="https://go.xlirdr.com"], :root [data-css-class="dfp-inarticle"], :root a[href^="https://l.hyenadata.com/"], :root a[href^="https://go.tmrjmp.com"], :root a[href^="https://zirdough.net/"], :root a[href^="https://s.deltraff.com/"], :root a[href^="https://go.markets.com/visit/?bta="], :root a[href^="https://billing.purevpn.com/aff.php"] > img, :root a[href^="https://go.hpyrdr.com/"], :root a[href^="https://lijavaxa.com/"], :root a[href^="https://go.goaserv.com/"], :root a[href^="https://t.hrtye.com/"], :root a[href^="https://go.etoro.com/"] > img, :root a[href^="https://go.dmzjmp.com"], :root a[href^="https://www.bang.com/?aff="], :root #mgb-container > #mgb, :root a[href^="https://go.admjmp.com"], :root a[href^="https://ak.stikroltiltoowi.net/"], :root a[href^="https://get.surfshark.net/aff_c?"][href*="&aff_id="] > img, :root a[href^="https://www.adskeeper.com"], :root a[data-redirect^="https://paid.outbrain.com/network/redir?"], :root [href^="https://clicks.affstrack.com/"] > img, :root a[href^="https://ak.hauchiwu.com/"], :root a[href^="https://engine.phn.doublepimp.com/"], :root a[href^="https://engine.blueistheneworanges.com/"], :root a[href^="https://drumskilxoa.click/"], :root a[href^="https://dl-protect.net/"], :root a[href*=".foxqck.com/"], :root a[href^="https://ctosrd.com/"], :root a[href^="https://clixtrac.com/"], :root [href^="https://noqreport.com/"] > img, :root a[href^="https://clicks.pipaffiliates.com/"], :root app-advertisement, :root a[href^="https://getmatchedlocally.com/"], :root a[href^="https://clickins.slixa.com/"], :root a[href^="https://datewhisper.life/"], :root a[href^="https://get-link.xyz/"], :root a[href^="https://click.linksynergy.com/fs-bin/"] > img, :root a[href^="https://combodef.com/"], :root a[href^="https://click.hoolig.app/"], :root a[href^="https://click.ggpickaff.com/"], :root a[href^="https://track.totalav.com/"], :root a[href^="https://ctrdwm.com/"], :root img[src^="https://images.purevpnaffiliates.com"], :root a[href^="https://porntubemate.com/"], :root a[href^="https://clickadilla.com/"], :root a[href^="https://click.dtiserv2.com/"], :root a[href^="https://go.xlvirdr.com"], :root a[href^="http://www.iyalc.com/"], :root a[href^="https://claring-loccelkin.com/"], :root a[href^="https://bongacams2.com/track?"], :root a[href^="https://t.ajrkm1.com/"], :root a[href^="https://bongacams10.com/track?"], :root a[href^="https://www.sheetmusicplus.com/"][href*="?aff_id="], :root a[href^="https://bngpt.com/"], :root a[href^="https://black77854.com/"], :root a[href^="https://rixofa.com/"], :root #ads[style^="position: absolute; z-index: 30; width: 100%; height"], :root a[href^="https://disobediencecalculatormaiden.com/"], :root a[href^="https://best-experience-cool.com/"], :root a[href^="https://banners.livepartners.com/"], :root a[href^="https://myclick-2.com/"], :root a[href^="https://sexynearme.com/"], :root a[href^="https://baipahanoop.net/"], :root a[href^="http://revolvemockerycopper.com/"], :root a[href^="https://awptjmp.com/"], :root a[href^="https://join.sexworld3d.com/track/"], :root a[href^="https://aweptjmp.com/"], :root a[href^="https://ausoafab.net/"], :root a[href^="https://adclick.g.doubleclick.net/"], :root a[href^="https://aj1070.online/"], :root a[href^="https://bc.game/"], :root a[href^="https://ak.oalsauwy.net/"], :root a[href^="https://a.bestcontentoperation.top/"], :root a[href^="https://adultfriendfinder.com/go/"], :root a[href^="https://ads.planetwin365affiliate.com/"], :root a[href^="https://ads.leovegas.com/"], :root .nya-slot[style], :root a[href^="https://a.bestcontentweb.top/"], :root a[href^="https://a2.adform.net/"], :root a[href^="https://a.candyai.love/"], :root a[href^="https://playnano.online/offerwalls/?ref="], :root a[href^="https://a.adtng.com/"], :root .banner-img > .pbl, :root [data-m-ad-id], :root a[href^="https://a-ads.com/"], :root [id^="ad_slider"], :root a[href^="https://click.ggpickyaff.com/"], :root broadstreet-zone-container, :root a[href^="https://ak.psaltauw.net/"], :root a[href^="https://1winpb.com/"], :root div[id^="rc-widget-"], :root a[href^="http://eslp34af.click/"], :root a[href^="https://turnstileunavailablesite.com/"], :root a[href^="https://chaturbate.com/in/?"], :root a[href^="https://prf.hn/click/"][href*="/creativeref:"] > img, :root a[href*="&maxads="], :root a[href^="http://www.adultempire.com/unlimited/promo?"][href*="&partner_id="], :root a[href^="https://1betandgonow.com/"], :root a[href^="https://eergortu.net/"], :root div[id^="optidigital-adslot"], :root a[href^="https://123-stream.org/"], :root a[href^="https://in.rabbtrk.com/"], :root a[href^="http://www.h4trck.com/"], :root a[href^="http://www.friendlyduck.com/AF_"], :root a[href^="https://go.rmhfrtnd.com"], :root a[href^="https://allhost.shop/aff.php?"], :root [data-dynamic-ads], :root a[href^="http://vnte9urn.click/"], :root a[href^="http://troopsassistedstupidity.com/"], :root a[href^="http://trk.globwo.online/"], :root a[href^="https://random-affiliate.atimaze.com/"], :root a-ad, :root a[href^="https://offhandpump.com/"], :root a[href^="http://stickingrepute.com/"], :root #slashboxes > .deals-rail, :root a[href^="http://roadcontagion.com/"], :root a[href^="http://premonitioninventdisagree.com/"], :root a[href^="http://cam4com.go2cloud.org/aff_c?"], :root a[href^="https://ads.betfair.com/redirect.aspx?"], :root [href^="https://www.mypatriotsupply.com/"] > img, :root a[href^="https://trk.softonixs.xyz/"], :root [data-advadstrackid], :root a[href^="http://muzzlematrix.com/"], :root a[href^="https://track.adform.net/"], :root a[href^="http://avthelkp.net/"], :root a[href^="https://a.medfoodhome.com/"], :root a[href^="https://engine.flixtrial.com/"], :root [data-type="ad-vertical"], :root [data-taboola-options], :root a[href^="http://annulmentequitycereals.com/"], :root a[href^="//startgaming.net/tienda/" i], :root a[href^="https://join.virtualtaboo.com/track/"], :root [id^="ad_sky"], :root a[href^="http://coefficienttolerategravel.com/"], :root a[href^="https://a.medfoodsafety.com/"], :root a[href^="//go.eabids.com/"], :root a[href^="//ejitsirdosha.net/"], :root a[href^=" https://www.friendlyduck.com/AF_"], :root [data-cl-spot-id], :root a[href*="/jump/next.php?r="], :root a[href^="https://go.rmishe.com/"], :root [href^="https://ilovemyfreedoms.com/landing-"], :root a[href^="https://syndication.optimizesrv.com/"], :root a[href*="//daichoho.com/"], :root a[href^="https://go.nordvpn.net/aff"] > img, :root .\[\&_\.gdprAdTransparencyCogWheelButton\]\:\!pjra-z-\[5\], :root [href^="http://clicks.totemcash.com/"], :root a[href^="https://ad.zanox.com/ppc/"] > img, :root a[href^="https://lone-pack.com/"], :root [data-d-ad-id], :root a[href*=".engine.adglare.net/"], :root a[href^="https://t.ajrkm3.com/"], :root [href^="https://aads.com/campaigns/"], :root a[href^="//stighoazon.com/"], :root [href^="https://www.profitablegatecpm.com/"], :root div[id^="lazyad-"], :root a[href^="http://com-1.pro/"], :root a[href*=".cfm?domain="][href*="&fp="], :root [data-ad-name], :root a[href^="https://loboclick.com/"], :root a[data-url^="https://vulpix.bet/?ref="], :root a[href^="https://ab.advertiserurl.com/aff/"], :root a[data-oburl^="https://paid.outbrain.com/network/redir?"], :root a[href^="https://go.xlivrdr.com"], :root [onclick^="location.href='https://1337x.vpnonly.site/"], :root [name^="google_ads_iframe"], :root [id^="section-ad-banner"], :root a[href^="https://www.goldenfrog.com/vyprvpn?offer_id="][href*="&aff_id="], :root a[href*="//jjgirls.com/sex/Chaturbate"], :root [id^="ad-wrap-"], :root [href^="https://zone.gotrackier.com/"], :root a[href^="http://sarcasmadvisor.com/"], :root [href^="https://www.restoro.com/"], :root [href^="https://www.targetingpartner.com/"], :root .section-subheader > .section-hotel-prices-header, :root [href^="https://www.hostg.xyz/"] > img, :root a[href^="http://adultfriendfinder.com/go/"], :root a[href^="https://fastestvpn.com/lifetime-special-deal?a_aid="], :root a[href^="https://tour.mrskin.com/"], :root [href^="https://www.brighteonstore.com/products/"] img, :root citrus-ad-wrapper, :root a[href^="https://go.grinsbest.com/"], :root a[href^="https://vo2.qrlsx.com/"], :root [href^="https://www.avantlink.com/click.php"] img, :root a[href^="https://t.acam.link/"], :root a[href^="https://go.strpjmp.com/"], :root [href^="https://url.totaladblock.com/"], :root div[id^="div-ads-"], :root [href^="https://rapidgator.net/article/premium/ref/"], :root [href^="https://join.girlsoutwest.com/"], :root a[href^="https://activate-game.com/"], :root .scroll-fixable.rail-right > .deals-rail, :root [data-wpas-zoneid], :root a[href^="https://track.aftrk3.com/"], :root [href^="https://join3.bannedsextapes.com"], :root a[href^="https://bodelen.com/"], :root a[href*=".g2afse.com/"], :root div[id^="adngin-"], :root [data-rc-widget], :root span[data-ez-ph-id], :root [href^="https://track.aftrk1.com/"], :root [href^="https://join.playboyplus.com/track/"], :root a[href^="https://go.xxxijmp.com"], :root [href^="https://istlnkcl.com/"], :root a[href^="https://tm-offers.gamingadult.com/"], :root [href^="https://charmingdatings.life/"], :root [href="https://adstub.net/indo666/"], :root [href^="https://glersakr.com/"], :root a[href^="https://a.bestcontentfood.top/"], :root [href^="https://cpa.10kfreesilver.com/"], :root [data-id^="div-gpt-ad"], :root a[href^="https://tracker.loropartners.com/"], :root [href^="https://awbbjmp.com/"], :root div[ow-ad-unit-wrapper], :root a[data-href^="http://ads.trafficjunky.net/"], :root a[href^="http://partners.etoro.com/"], :root a[href^="https://www.friendlyduck.com/AF_"], :root [href^="https://ad1.adfarm1.adition.com/"], :root a[href^="https://bngprm.com/"], :root [href^="https://shiftnetwork.infusionsoft.com/go/"] > img, :root a[href^="https://go.bushheel.com/"], :root a[href^="https://ctjdwm.com/"], :root a[href^="https://camfapr.com/landing/click/"], :root div[data-ad-wrapper], :root .gnt_em_vp_c[data-g-s="vp_dk"], :root [href="//sexcams.plus/"], :root [href^="http://www.mypillow.com/"] > img, :root a[href^="https://promerycergerful.com/"], :root #kt_player > a[target="_blank"], :root a[href^="http://bongacams.com/track?"], :root [href^="http://mypillow.com/"] > img, :root [href="https://ourgoldguy.com/contact/"] img, :root .ob_container .item-container-obpd, :root [id^="div-gpt-ad"], :root a[href^="https://go.rmhfrtnd.com/"], :root [href="https://jdrucker.com/gold"] > img, :root a[href^="https://www.liquidfire.mobi/"], :root .grid > .container > #aside-promotion, :root DFP-AD, :root [href^="https://go.xlrdr.com"], :root a[href^="https://s.cant3am.com/"], :root [data-testid^="taboola-"], :root a[href^="https://track.1234sd123.com/"], :root zeus-ad, :root [data-testid="prism-ad-wrapper"], :root [href^="https://ad.admitad.com/"], :root [href^="https://mypillow.com/"] > img, :root [data-testid="ad_testID"], :root [href^="https://antiagingbed.com/discount/"] > img, :root a[href*=".adsrv.eacdn.com/"], :root [href^="https://optimizedelite.com/"] > img, :root [data-name="adaptiveConstructorAd"], :root a[href^="https://go.cmtaffiliates.com/"], :root [data-testid="adBanner-wrapper"], :root [href^="https://mylead.global/stl/"] > img, :root [href^="https://mypatriotsupply.com/"] > img, :root a[href^="https://go.hpyjmp.com"], :root iframe[scrolling="no"][sandbox*="allow-popups allow-modals"][style^="width: 100%; height: 100%; border: none;"], :root [href^="https://mystore.com/"] > img, :root a[href^="https://81ac.xyz/"], :root [href^="https://wct.link/click?"], :root div[data-adunit], :root app-large-ad, :root [href^="https://turtlebids.irauctions.com/"] img, :root a[href^="https://believessway.com/"], :root a[href^="https://witnessjacket.com/"], :root [data-mobile-ad-id], :root [class^="amp-ad-"], :root a[href^="http://handgripvegetationhols.com/"], :root a[href^="https://go.bbrdbr.com"], :root a[href^="https://fc.lc/ref/"], :root [data-adshim], :root topadblock, :root a[href^="//s.zlinkd.com/"], :root #teaser1[style^="width:autopx;"], :root [href^="https://www.cloudways.com/en/?id"], :root [data-asg-ins], :root a[href^="https://gamingadlt.com/?offer="], :root [data-desktop-ad-id], :root [data-adbridg-ad-class], :root #teaser3[style^="width:autopx;"], :root [data-adblockkey], :root [data-block-type="ad"], :root [data-ad-width], :root [onclick*="content.ad/"], :root [data-ad-manager-id], :root AMP-AD, :root [data-ad-cls], :root [data-ez-name], :root a[href^="https://go.mnaspm.com/"], :root a[href^="https://service.bv-aff-trx.com/"], :root a[href^="https://6-partner.com/"], :root [class^="s2nPlayer"], :root a[href^="https://traffdaq.com/"], :root [data-testid="commercial-label-taboola"], :root [class^="div-gpt-ad"], :root a[href^="http://tc.tradetracker.net/"] > img, :root a[href^="https://www8.smartadserver.com/"], :root a[href^="https://pb-imc.com/"], :root [href^="https://affiliate.fastcomet.com/"] > img, :root [class^="adDisplay-module"], :root [data-freestar-ad][id], :root AD-SLOT, :root a[href^="https://www.googleadservices.com/pagead/aclk?"] > img, :root [data-ad-module], :root a[href^="https://go.skinstrip.net"][href*="?campaignId="], :root #teaser2[style^="width:autopx;"], :root [data-revive-zoneid], :root a[href^="https://losingoldfry.com/"], :root div[id^="div-gpt-"], :root a[href^="https://gml-grp.com/"], :root .ob_dual_right > .ob_ads_header ~ .odb_div, :root a[href^="https://cam4com.go2cloud.org/"], :root a[href^="http://li.blogtrottr.com/click?"], :root a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"], :root a[href^="https://t.ajump1.com/"], :root a[href^="https://go.xxxjmp.com"], :root #leader-companion > a[href], :root a[href^="https://wittered-mainging.com/"], :root #teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103;"], :root [href^="https://wwp.hoqodd.com/redirect-zone/"] { display: none !important; }</style></head>
+<body class="bg-white text-fli-dark">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
+  <div class="flex items-center justify-between px-4 py-3">
+    <div class="flex items-center space-x-2">
+      <div class="text-2xl flame-icon font-bold">🔥</div>
+      <span class="font-bold text-lg">FLI</span>
+    </div>
+    <div class="flex space-x-1">
+      <button onclick="showScreen('welcome')" class="px-3 py-1 text-sm rounded-full text-gray-600">Home</button>
+      <button onclick="showScreen('programs')" class="px-3 py-1 text-sm rounded-full text-gray-600">Programs</button>
+      <button onclick="showScreen('pricing')" class="px-3 py-1 text-sm rounded-full text-gray-600">Plans</button>
+      <button onclick="showScreen('login')" class="px-3 py-1 text-sm rounded-full text-gray-600">Login</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Welcome Screen -->
+<div id="welcome-screen" class="screen pt-16 hidden">
+  <!-- Hero Section -->
+  <div class="px-4 py-8 text-center bg-gradient-to-br from-fli-gray to-white">
+    <div class="text-4xl flame-icon font-bold mb-4">🔥</div>
+    <h1 class="text-3xl md:text-4xl font-bold mb-4 leading-tight">
+      Change Your <span class="text-fli-orange">'I Can't'</span><br>
+      to <span class="text-fli-orange">'I CAN'</span>
+    </h1>
+    <p class="text-gray-600 mb-6 max-w-md mx-auto">
+      Transform your body and mind with our integrated system blending Pilates, weight training, yoga &amp; calisthenics
+    </p>
+    <button onclick="showScreen('programs')" class="bg-fli-orange text-white px-8 py-3 rounded-full font-semibold hover:bg-fli-accent transition-colors">
+      Start Your Journey
+    </button>
+  </div>
+
+  <!-- Workout Carousel -->
+  <div class="px-4 py-6">
+    <h3 class="font-semibold mb-4 text-center">Experience Our Methods</h3>
+    <div class="carousel-container flex space-x-4 overflow-x-auto pb-4">
+      <div class="flex-shrink-0 w-64 bg-gradient-to-br from-orange-100 to-orange-50 rounded-xl p-4">
+        <div class="text-4xl mb-2">🏋️‍♀️</div>
+        <h4 class="font-semibold mb-2">Weight Training</h4>
+        <p class="text-sm text-gray-600">Build strength and muscle definition</p>
+      </div>
+      <div class="flex-shrink-0 w-64 bg-gradient-to-br from-purple-100 to-purple-50 rounded-xl p-4">
+        <div class="text-4xl mb-2">🧘‍♀️</div>
+        <h4 class="font-semibold mb-2">Pilates</h4>
+        <p class="text-sm text-gray-600">Core strength and flexibility</p>
+      </div>
+      <div class="flex-shrink-0 w-64 bg-gradient-to-br from-green-100 to-green-50 rounded-xl p-4">
+        <div class="text-4xl mb-2">🤸‍♀️</div>
+        <h4 class="font-semibold mb-2">Calisthenics</h4>
+        <p class="text-sm text-gray-600">Bodyweight mastery and control</p>
+      </div>
+      <div class="flex-shrink-0 w-64 bg-gradient-to-br from-blue-100 to-blue-50 rounded-xl p-4">
+        <div class="text-4xl mb-2">🕉️</div>
+        <h4 class="font-semibold mb-2">Yoga</h4>
+        <p class="text-sm text-gray-600">Balance, flexibility, and mindfulness</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Benefits Section -->
+  <div class="px-4 py-6 bg-fli-gray">
+    <h3 class="font-semibold text-center mb-6">Build Your Foundation</h3>
+    <div class="grid grid-cols-2 gap-4 max-w-md mx-auto">
+      <div class="text-center">
+        <div class="text-2xl mb-2">💪</div>
+        <span class="text-sm font-medium">Strength</span>
+      </div>
+      <div class="text-center">
+        <div class="text-2xl mb-2">🤸</div>
+        <span class="text-sm font-medium">Flexibility</span>
+      </div>
+      <div class="text-center">
+        <div class="text-2xl mb-2">⚖️</div>
+        <span class="text-sm font-medium">Balance</span>
+      </div>
+      <div class="text-center">
+        <div class="text-2xl mb-2">🔋</div>
+        <span class="text-sm font-medium">Endurance</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Programs Screen -->
+<div id="programs-screen" class="screen pt-16 hidden">
+  <div class="px-4 py-6">
+    <h2 class="text-2xl font-bold mb-6 text-center">Choose Your Program</h2>
+
+    <!-- 28-Day Power P.L.A.Y. -->
+    <div class="bg-gradient-to-r from-fli-orange to-fli-accent rounded-xl p-6 mb-6 text-white">
+      <h3 class="text-xl font-bold mb-2">28-Day Power P.L.A.Y.</h3>
+      <p class="mb-4 opacity-90">Pilates • Lift • Align • Yoga - Complete transformation program</p>
+      <div class="flex space-x-3">
+        <button onclick="showScreen('pricing')" class="bg-white text-fli-orange px-4 py-2 rounded-full font-semibold text-sm">
+          Sign Me Up
+        </button>
+        <button class="border border-white/30 text-white px-4 py-2 rounded-full text-sm">
+          More Details
+        </button>
+      </div>
+    </div>
+
+    <!-- Other Programs -->
+    <div class="space-y-4">
+      <div class="bg-white border border-gray-200 rounded-xl p-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h4 class="font-semibold">Weight Training</h4>
+            <p class="text-sm text-gray-600">Strength-focused sessions</p>
+          </div>
+          <div class="text-2xl">🏋️‍♀️</div>
+        </div>
+        <div class="flex space-x-3 mt-3">
+          <button onclick="showScreen('booking')" class="bg-fli-orange text-white px-4 py-2 rounded-full text-sm">Sign Me Up</button>
+          <button class="border border-gray-300 px-4 py-2 rounded-full text-sm">More Details</button>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-xl p-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h4 class="font-semibold">Pilates</h4>
+            <p class="text-sm text-gray-600">Core strength &amp; flexibility</p>
+          </div>
+          <div class="text-2xl">🧘‍♀️</div>
+        </div>
+        <div class="flex space-x-3 mt-3">
+          <button onclick="showScreen('booking')" class="bg-fli-orange text-white px-4 py-2 rounded-full text-sm">Sign Me Up</button>
+          <button class="border border-gray-300 px-4 py-2 rounded-full text-sm">More Details</button>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-xl p-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h4 class="font-semibold">Mobility</h4>
+            <p class="text-sm text-gray-600">Movement &amp; recovery focused</p>
+          </div>
+          <div class="text-2xl">🤸‍♀️</div>
+        </div>
+        <div class="flex space-x-3 mt-3">
+          <button onclick="showScreen('booking')" class="bg-fli-orange text-white px-4 py-2 rounded-full text-sm">Sign Me Up</button>
+          <button class="border border-gray-300 px-4 py-2 rounded-full text-sm">More Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Pricing Screen -->
+<div id="pricing-screen" class="screen pt-16">
+  <div class="px-4 py-6">
+    <h2 class="text-2xl font-bold mb-6 text-center">Plans &amp; Pricing</h2>
+
+    <!-- Virtual Gym Plans -->
+    <div class="mb-8">
+      <h3 class="font-semibold mb-4">Virtual Gym Membership</h3>
+      <div class="bg-white border border-gray-200 rounded-xl p-4 mb-4">
+        <div class="flex items-center justify-between mb-4">
+          <span class="font-medium">Duration</span>
+          <div class="flex bg-gray-100 rounded-full p-1">
+            <button onclick="updatePricing(4)" id="btn-4" class="px-3 py-1 rounded-full text-sm text-gray-600">4 weeks</button>
+            <button onclick="updatePricing(8)" id="btn-8" class="px-3 py-1 rounded-full text-sm text-gray-600">8 weeks</button>
+            <button onclick="updatePricing(12)" id="btn-12" class="px-3 py-1 rounded-full text-sm bg-fli-orange text-white">12 weeks</button>
+          </div>
+        </div>
+        <div class="text-center">
+          <div class="text-3xl font-bold text-fli-orange mb-2" id="price-display">$280</div>
+          <div class="text-sm text-gray-600" id="price-per-week">per 4-week block</div>
+          <div class="text-xs text-green-600 font-medium" id="savings-display">Save $45 per block!</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personal Training -->
+    <div class="mb-8">
+      <h3 class="font-semibold mb-4">Personal Training</h3>
+      <div class="space-y-3">
+        <div class="bg-white border border-gray-200 rounded-xl p-4 flex justify-between items-center">
+          <div>
+            <h4 class="font-medium">Private Session (50 min)</h4>
+            <p class="text-sm text-gray-600">In-person or virtual</p>
+          </div>
+          <div class="text-xl font-bold text-fli-orange">$80</div>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-xl p-4 flex justify-between items-center">
+          <div>
+            <h4 class="font-medium">Private Session (30 min)</h4>
+            <p class="text-sm text-gray-600">In-person or virtual</p>
+          </div>
+          <div class="text-xl font-bold text-fli-orange">$45</div>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-xl p-4 flex justify-between items-center">
+          <div>
+            <h4 class="font-medium">Semi-Private (50 min)</h4>
+            <p class="text-sm text-gray-600">2-3 people, in-person or virtual</p>
+          </div>
+          <div class="text-xl font-bold text-fli-orange">$65</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Virtual Studio Access -->
+    <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-4">
+      <h3 class="font-semibold mb-3">Virtual Studio Access</h3>
+      <div class="space-y-2 text-sm">
+        <div class="flex justify-between">
+          <span>Live streams per month</span>
+          <span class="font-medium">4 sessions</span>
+        </div>
+        <div class="flex justify-between">
+          <span>Video replay access</span>
+          <span class="font-medium">2 days</span>
+        </div>
+        <div class="flex justify-between">
+          <span>Monthly membership</span>
+          <span class="font-bold text-fli-orange">$49/month</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Booking Screen -->
+<div id="booking-screen" class="screen hidden pt-16">
+  <div class="px-4 py-6">
+    <h2 class="text-2xl font-bold mb-6 text-center">Book Your Session</h2>
+
+    <div class="space-y-6">
+      <!-- Session Type -->
+      <div>
+        <label class="block font-medium mb-3">Session Type</label>
+        <div class="grid grid-cols-2 gap-3">
+          <button onclick="selectOption('session-type', 'virtual')" id="virtual-btn" class="p-3 border border-gray-300 rounded-xl text-center bg-fli-orange text-white">
+            <div class="text-xl mb-1">💻</div>
+            <div class="text-sm font-medium">Virtual</div>
+          </button>
+          <button onclick="selectOption('session-type', 'in-person')" id="in-person-btn" class="p-3 border border-gray-300 rounded-xl text-center">
+            <div class="text-xl mb-1">🏢</div>
+            <div class="text-sm font-medium">In-Person</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Trainer -->
+      <div>
+        <label class="block font-medium mb-3">Choose Your Trainer</label>
+        <select class="w-full p-3 border border-gray-300 rounded-xl" onchange="updateBookingSummary()">
+          <option value="coach-l">Coach L - Lead Trainer</option>
+          <option value="coach-m">Coach M - Pilates Specialist</option>
+          <option value="coach-j">Coach J - Strength Expert</option>
+        </select>
+      </div>
+
+      <!-- Duration -->
+      <div>
+        <label class="block font-medium mb-3">Duration</label>
+        <div class="grid grid-cols-2 gap-3">
+          <button onclick="selectDuration(30)" id="duration-30" class="p-3 border border-gray-300 rounded-xl text-center">
+            <div class="font-medium">30 min</div>
+            <div class="text-sm text-gray-600">$45</div>
+          </button>
+          <button onclick="selectDuration(50)" id="duration-50" class="p-3 border border-gray-300 rounded-xl text-center bg-fli-orange text-white">
+            <div class="font-medium">50 min</div>
+            <div class="text-sm">$80</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modality -->
+      <div>
+        <label class="block font-medium mb-3">Focus Area</label>
+        <select class="w-full p-3 border border-gray-300 rounded-xl">
+          <option>Strength Training</option>
+          <option>Pilates</option>
+          <option>Mobility &amp; Recovery</option>
+          <option>Yoga Flow</option>
+          <option>Mixed Training</option>
+        </select>
+      </div>
+
+      <!-- Booking Summary -->
+      <div class="bg-fli-gray rounded-xl p-4">
+        <h4 class="font-semibold mb-3">Booking Summary</h4>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between">
+            <span>Session Type:</span>
+            <span id="summary-type">Virtual</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Duration:</span>
+            <span id="summary-duration">50 minutes</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Trainer:</span>
+            <span>Coach L</span>
+          </div>
+          <hr class="my-2">
+          <div class="flex justify-between font-semibold">
+            <span>Total:</span>
+            <span class="text-fli-orange" id="summary-price">$80</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="w-full bg-fli-orange text-white py-3 rounded-xl font-semibold">
+        Confirm Booking
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Login Screen -->
+<div id="login-screen" class="screen hidden pt-16">
+  <div class="px-4 py-8">
+    <div class="text-center mb-8">
+      <div class="text-4xl flame-icon font-bold mb-4">🔥</div>
+      <h2 class="text-2xl font-bold mb-2">Welcome Back</h2>
+      <p class="text-gray-600">Sign in to continue your fitness journey</p>
+    </div>
+
+    <div class="space-y-4 max-w-sm mx-auto">
+      <!-- Google Sign In -->
+      <button class="w-full flex items-center justify-center space-x-3 p-3 border border-gray-300 rounded-xl hover:bg-gray-50 transition-colors">
+        <div class="text-xl">🔍</div>
+        <span class="font-medium">Sign in with Google</span>
+      </button>
+
+      <div class="flex items-center space-x-4">
+        <hr class="flex-1">
+        <span class="text-gray-500 text-sm">or</span>
+        <hr class="flex-1">
+      </div>
+
+      <!-- Email Form -->
+      <div class="space-y-4">
+        <input type="email" placeholder="Email address" class="w-full p-3 border border-gray-300 rounded-xl">
+        <input type="password" placeholder="Password" class="w-full p-3 border border-gray-300 rounded-xl">
+        <button class="w-full bg-fli-orange text-white py-3 rounded-xl font-semibold">
+          Sign In
+        </button>
+      </div>
+
+      <div class="text-center">
+        <a href="#" class="text-fli-orange text-sm">Forgot password?</a>
+      </div>
+
+      <hr>
+
+      <div class="text-center">
+        <p class="text-gray-600 text-sm mb-3">Don't have an account?</p>
+        <button onclick="showScreen('dashboard')" class="w-full border border-fli-orange text-fli-orange py-3 rounded-xl font-semibold">
+          Sign Up with Email
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Dashboard Screen -->
+<div id="dashboard-screen" class="screen hidden pt-16">
+  <div class="px-4 py-6">
+    <!-- Welcome Header -->
+    <div class="bg-gradient-to-r from-fli-orange to-fli-accent rounded-xl p-6 mb-6 text-white">
+      <h2 class="text-xl font-bold mb-2">Welcome back, Sarah! 🔥</h2>
+      <p class="opacity-90">Ready to ignite your potential today?</p>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="grid grid-cols-2 gap-4 mb-6">
+      <div class="bg-white border border-gray-200 rounded-xl p-4 text-center">
+        <div class="text-2xl font-bold text-fli-orange">12</div>
+        <div class="text-sm text-gray-600">Days Active</div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-xl p-4 text-center">
+        <div class="text-2xl font-bold text-fli-orange">8</div>
+        <div class="text-sm text-gray-600">Workouts Done</div>
+      </div>
+    </div>
+
+    <!-- Progress Tracking -->
+    <div class="bg-white border border-gray-200 rounded-xl p-4 mb-6">
+      <h3 class="font-semibold mb-4">Track Your Progress</h3>
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm">Strength</span>
+          <div class="flex-1 mx-3 bg-gray-200 rounded-full h-2">
+            <div class="bg-fli-orange h-2 rounded-full" style="width: 65%"></div>
+          </div>
+          <span class="text-sm font-medium">65%</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-sm">Flexibility</span>
+          <div class="flex-1 mx-3 bg-gray-200 rounded-full h-2">
+            <div class="bg-fli-orange h-2 rounded-full" style="width: 45%"></div>
+          </div>
+          <span class="text-sm font-medium">45%</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-sm">Balance</span>
+          <div class="flex-1 mx-3 bg-gray-200 rounded-full h-2">
+            <div class="bg-fli-orange h-2 rounded-full" style="width: 80%"></div>
+          </div>
+          <span class="text-sm font-medium">80%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Before/After Upload -->
+    <div class="bg-fli-gray rounded-xl p-4 mb-6">
+      <h3 class="font-semibold mb-3">Document Your Journey</h3>
+      <div class="grid grid-cols-2 gap-3">
+        <button class="border-2 border-dashed border-gray-300 rounded-xl p-6 text-center">
+          <div class="text-2xl mb-2">📷</div>
+          <div class="text-sm text-gray-600">Before Photo</div>
+        </button>
+        <button class="border-2 border-dashed border-gray-300 rounded-xl p-6 text-center">
+          <div class="text-2xl mb-2">📸</div>
+          <div class="text-sm text-gray-600">Progress Photo</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="space-y-3">
+      <button onclick="showScreen('programs')" class="w-full bg-fli-orange text-white p-4 rounded-xl font-semibold flex items-center justify-between">
+        <span>Start 28-Day Power P.L.A.Y.</span>
+        <span>→</span>
+      </button>
+      <button onclick="showScreen('booking')" class="w-full border border-fli-orange text-fli-orange p-4 rounded-xl font-semibold flex items-center justify-between">
+        <span>Book Personal Session</span>
+        <span>→</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Screen navigation
+  function showScreen(screenName) {
+    // Hide all screens
+    document.querySelectorAll('.screen').forEach(screen => {
+      screen.classList.add('hidden');
+    });
+
+    // Show selected screen
+    document.getElementById(screenName + '-screen').classList.remove('hidden');
+
+    // Update nav buttons
+    document.querySelectorAll('nav button').forEach(btn => {
+      btn.classList.remove('bg-fli-orange', 'text-white');
+      btn.classList.add('text-gray-600');
+    });
+  }
+
+  // Pricing functionality
+  function updatePricing(weeks) {
+    const prices = { 4: 325, 8: 305, 12: 280 };
+    const savings = { 4: '', 8: 'Save $20 per block!', 12: 'Save $45 per block!' };
+
+    document.getElementById('price-display').textContent = '$' + prices[weeks];
+    document.getElementById('price-per-week').textContent = 'per 4-week block';
+    document.getElementById('savings-display').textContent = savings[weeks];
+
+    // Update button styles
+    document.querySelectorAll('[id^="btn-"]').forEach(btn => {
+      btn.classList.remove('bg-fli-orange', 'text-white');
+      btn.classList.add('text-gray-600');
+    });
+    document.getElementById('btn-' + weeks).classList.add('bg-fli-orange', 'text-white');
+    document.getElementById('btn-' + weeks).classList.remove('text-gray-600');
+  }
+
+  // Booking functionality
+  function selectOption(type, value) {
+    if (type === 'session-type') {
+      document.getElementById('virtual-btn').classList.remove('bg-fli-orange', 'text-white');
+      document.getElementById('in-person-btn').classList.remove('bg-fli-orange', 'text-white');
+      document.getElementById(value + '-btn').classList.add('bg-fli-orange', 'text-white');
+      document.getElementById('summary-type').textContent = value.charAt(0).toUpperCase() + value.slice(1);
+    }
+  }
+
+  function selectDuration(minutes) {
+    const prices = { 30: 45, 50: 80 };
+
+    document.getElementById('duration-30').classList.remove('bg-fli-orange', 'text-white');
+    document.getElementById('duration-50').classList.remove('bg-fli-orange', 'text-white');
+    document.getElementById('duration-' + minutes).classList.add('bg-fli-orange', 'text-white');
+
+    document.getElementById('summary-duration').textContent = minutes + ' minutes';
+    document.getElementById('summary-price').textContent = '$' + prices[minutes];
+  }
+
+  function updateBookingSummary() {
+    // This would update the booking summary based on selections
+  }
+
+  // Initialize the app
+  document.addEventListener('DOMContentLoaded', function() {
+    showScreen('welcome');
+  });
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96b9723af31f3ab6',t:'MTc1NDU5NzcyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;"></iframe>
+
+</body></html>
